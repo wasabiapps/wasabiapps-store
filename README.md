@@ -1,0 +1,2 @@
+# wasabiapps-store
+Магазин приложений
